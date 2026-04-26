@@ -1,0 +1,1 @@
+# Desenvolvimento-e-Treinamento-de-Rede-Neural-para-Resolu-o-de-CAPTCHA
